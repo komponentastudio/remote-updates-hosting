@@ -1,13 +1,13 @@
-version: 0.6.4
+version: 0.6.5
 files:
-  - url: https://github.com/komponentastudio/remote-updates-hosting/releases/download/v0.6.4/Remote-0.6.4-arm64-mac.zip
-    sha512: xRCGpc1MZZQXazEPhAUzMWGtKyk6VTp2lAqW8t9v30sG8ySEFnJ33/hGQvjfQh7psVPfCQeYYfCemafdlA4lLA==
-    size: 264707654
-  - url: Remote-0.6.4-arm64.dmg
-    sha512: XQ4HSyhHqiAkoWW9P5SKWhg7JXLB7FgjMZiCjBup5XsPNIDO8sPhP2C9XajClW2m5yzCV4h8Dg88RK1GT2Ph2Q==
-    size: 275307901
-path: https://github.com/komponentastudio/remote-updates-hosting/releases/download/v0.6.4/Remote-0.6.4-arm64-mac.zip
-sha512: xRCGpc1MZZQXazEPhAUzMWGtKyk6VTp2lAqW8t9v30sG8ySEFnJ33/hGQvjfQh7psVPfCQeYYfCemafdlA4lLA==
-releaseDate: '2026-11-25T13:39:18.165Z'
+  - url: https://github.com/komponentastudio/remote-updates-hosting/releases/download/v0.6.5/Remote-0.6.5-arm64-mac.zip
+    sha512: RW0S8O3tFNbLqPDlmqRDT/tMoSYq8ULVFkz1mosxKSYWMBUGAcgYwXodwB95mBAQg+/9ReQFfZQMoWeIWDwcpg==
+    size: 264707319
+  - url: Remote-0.6.5-arm64.dmg
+    sha512: GO5BdSRlPJCkuK5/sRKZJPlnGilGCg8TKM7ChiP3pJll7vNLCmocYf0HI/F6qAIIqY/4XpFoQGbqvOaNgQtyfA==
+    size: 275307672
+path: https://github.com/komponentastudio/remote-updates-hosting/releases/download/v0.6.5/Remote-0.6.5-arm64-mac.zip
+sha512: RW0S8O3tFNbLqPDlmqRDT/tMoSYq8ULVFkz1mosxKSYWMBUGAcgYwXodwB95mBAQg+/9ReQFfZQMoWeIWDwcpg==
+releaseDate: '2026-12-04T13:46:03.055Z'
 
-releaseNotes: "<h3>Private chat history</h3><ul><li>Read and send messages in the same conversation from the lobby or a two-person call.</li><li>See earlier messages, links and images from eligible private call rooms.</li><li>Calls with additional participants have a separate room chat.</li></ul>"
+releaseNotes: "<h3>Lobby messages</h3><ul><li><b>Open unread messages reliably.</b> The chat button stays in place when the call controls appear.</li><li>The active app appears below your teammate’s name with space for the row’s buttons.</li></ul>"
